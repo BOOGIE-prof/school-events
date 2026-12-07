@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=800">
+<title>Патриотизм және табандылық айы — Ұлттық</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500;1,700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+.banner { width: 800px; height: 1800px; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+.nw { white-space: nowrap; }
+
+body { font-family: 'Montserrat', sans-serif; color: #0B3B4F; }
+.banner { background: #f3f8fb; }
+.hero { position: relative; height: 470px; flex: none; overflow: hidden; color: #fff; padding: 44px 56px 0;
+  background: linear-gradient(180deg, #00A3C4 0%, #0083A8 100%); border-radius: 0 0 56px 56px; }
+.sun { position: absolute; right: -90px; top: 40px; opacity: .22; display: flex; }
+.logo { display: flex; align-items: center; gap: 14px; position: relative; }
+.logo .wm b { display: block; font-size: 42px; font-weight: 900; line-height: 1; letter-spacing: 1px; }
+.logo .wm span { display: block; font-size: 15px; font-weight: 600; letter-spacing: 12.3px; margin-top: 4px; }
+.month { position: absolute; right: 56px; top: 50px; text-align: right; }
+.month b { display: block; font-size: 28px; font-weight: 800; letter-spacing: 3px; }
+.month span { display: block; font-size: 18px; font-weight: 600; letter-spacing: 2px; color: #FFC94A; margin-top: 2px; }
+.eyebrow { position: relative; display: inline-block; margin-top: 30px; border: 2px solid #FFC94A; color: #FFC94A;
+  border-radius: 30px; padding: 8px 20px; font-size: 16px; font-weight: 800; letter-spacing: 2.4px; }
+.title { position: relative; margin-top: 16px; font-weight: 900; letter-spacing: -1.5px; }
+.title div { display: flex; align-items: baseline; gap: 14px; font-size: 66px; line-height: 74px; }
+.title .g { color: #FFC94A; }
+.title .s { font-size: 32px; font-weight: 800; letter-spacing: 0; }
+.title .ay { font-size: 42px; letter-spacing: 1px; }
+.sub { position: relative; margin-top: 10px; font-size: 24px; font-weight: 700; }
+.orn { position: absolute; left: 40px; bottom: 22px; display: flex; }
+.card { margin: 24px 34px 0; background: #fff; border: 2px solid #d4e6ee; border-radius: 28px; padding: 20px 20px 16px; flex: none; }
+.sec { display: flex; align-items: baseline; justify-content: space-between; padding: 0 2px; margin-bottom: 12px; }
+.sec b { font-size: 26px; font-weight: 900; color: #0083A8; letter-spacing: 1px; }
+.sec span { font-size: 17px; font-weight: 600; color: #6b8794; }
+.wds, .row { display: grid; grid-template-columns: repeat(7, 92px); gap: 8px; }
+.wds { margin-bottom: 8px; }
+.wd { text-align: center; }
+.wd b { display: block; font-size: 19px; font-weight: 800; color: #0083A8; line-height: 1.1; }
+.wd span { display: block; font-size: 13px; font-weight: 600; color: #6b8794; }
+.wd.we b { color: #c99500; }
+.rows { display: flex; flex-direction: column; gap: 6px; }
+.c { height: 56px; border-radius: 12px; background: #f3f8fb; position: relative; }
+.c.empty { background: transparent; border: 2px dashed #d4e6ee; }
+.c.wk { background: #fff; border-top: 6px solid; box-shadow: none; }
+.c.wk { border-left: 0; border-right: 0; border-bottom: 0; }
+.c.we { background: #fbf6e6; }
+.c.hol { background: #e3f1f6; }
+.c .n { position: absolute; left: 10px; top: 4px; font-size: 24px; font-weight: 800; color: #0B3B4F; }
+.c.wk .n { top: -2px; }
+.c.we .n { color: #c99500; }
+.c.hol .n { color: #5b8aa0; }
+.c .ic { position: absolute; right: 8px; bottom: 7px; display: flex; }
+.legend { display: flex; justify-content: space-between; margin-top: 12px; font-size: 14px; font-weight: 600; color: #6b8794; }
+.legend span { display: flex; align-items: center; gap: 8px; }
+.legend i { width: 16px; height: 16px; border-radius: 5px; display: block; }
+.legend b { color: #0B3B4F; font-weight: 800; }
+.topics { margin: 18px 34px 0; flex: none; display: flex; flex-direction: column; gap: 8px; }
+.tp { display: flex; align-items: center; gap: 14px; background: #fff; border: 2px solid #d4e6ee; border-radius: 14px; padding: 8px 12px; height: 44px; }
+.tp .chip { color: #fff; border-radius: 8px; padding: 3px 6px; font-size: 11px; font-weight: 800; letter-spacing: .3px; width: 124px; white-space: nowrap; text-align: center; flex: none; }
+.tp b { font-size: 16px; font-weight: 800; color: #0B3B4F; }
+.tp span.nw { font-size: 13px; font-weight: 500; font-style: italic; color: #6b8794; }
+.tl { position: relative; margin: 18px 34px 0; flex: none; }
+.tl .sec { padding: 0 4px; }
+.line { position: absolute; left: 141px; top: 60px; bottom: 18px; width: 4px; border-radius: 2px; background: #FFC94A; }
+.ev { position: relative; display: flex; align-items: center; height: 50px; }
+.ev + .ev { margin-top: 6px; }
+.ev .d { width: 118px; text-align: right; font-size: 24px; font-weight: 900; color: #0083A8; margin-right: 6px; }
+.ev .pin { width: 40px; height: 40px; border-radius: 50%; border: 4px solid #f3f8fb; display: flex; align-items: center; justify-content: center; flex: none; }
+.ev .t { padding-left: 14px; }
+.ev .t b { display: block; font-size: 17px; font-weight: 800; line-height: 1.1; }
+.ev .t span { display: block; font-size: 13px; font-weight: 500; color: #6b8794; margin-top: 2px; }
+.foot { margin-top: auto; height: 96px; flex: none; background: #0B3B4F; color: #fff; text-align: center;
+  display: flex; flex-direction: column; justify-content: center; border-radius: 46px 46px 0 0; }
+.foot b { display: block; font-size: 23px; font-weight: 800; font-style: italic; color: #FFC94A; }
+.foot span { display: block; font-size: 15px; font-weight: 500; font-style: italic; opacity: .85; margin-top: 4px; }
+
+</style></head>
+<body><div class="banner" id="banner">
+
+<section class="hero">
+  <div class="sun"><svg width="380" height="380" viewBox="0 0 380 380" xmlns="http://www.w3.org/2000/svg"><circle cx="190.0" cy="190.0" r="91.2" fill="#FFC94A"/><g stroke="#FFC94A" stroke-width="8.4" stroke-linecap="round"><line x1="304.0" y1="190.0" x2="372.4" y2="190.0"/><line x1="300.1" y1="219.5" x2="366.2" y2="237.2"/><line x1="288.7" y1="247.0" x2="348.0" y2="281.2"/><line x1="270.6" y1="270.6" x2="319.0" y2="319.0"/><line x1="247.0" y1="288.7" x2="281.2" y2="348.0"/><line x1="219.5" y1="300.1" x2="237.2" y2="366.2"/><line x1="190.0" y1="304.0" x2="190.0" y2="372.4"/><line x1="160.5" y1="300.1" x2="142.8" y2="366.2"/><line x1="133.0" y1="288.7" x2="98.8" y2="348.0"/><line x1="109.4" y1="270.6" x2="61.0" y2="319.0"/><line x1="91.3" y1="247.0" x2="32.0" y2="281.2"/><line x1="79.9" y1="219.5" x2="13.8" y2="237.2"/><line x1="76.0" y1="190.0" x2="7.6" y2="190.0"/><line x1="79.9" y1="160.5" x2="13.8" y2="142.8"/><line x1="91.3" y1="133.0" x2="32.0" y2="98.8"/><line x1="109.4" y1="109.4" x2="61.0" y2="61.0"/><line x1="133.0" y1="91.3" x2="98.8" y2="32.0"/><line x1="160.5" y1="79.9" x2="142.8" y2="13.8"/><line x1="190.0" y1="76.0" x2="190.0" y2="7.6"/><line x1="219.5" y1="79.9" x2="237.2" y2="13.8"/><line x1="247.0" y1="91.3" x2="281.2" y2="32.0"/><line x1="270.6" y1="109.4" x2="319.0" y2="61.0"/><line x1="288.7" y1="133.0" x2="348.0" y2="98.8"/><line x1="300.1" y1="160.5" x2="366.2" y2="142.8"/></g></svg></div>
+  <div class="logo"><svg width="70" height="70" viewBox="40 40 418 418" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M52 112A60 60 0 0 1 112 52L375 52A8 8 0 0 1 383 60L383 312A8 8 0 0 1 375 320L130 320A48 48 0 0 0 82 368A48 48 0 0 0 130 416L417 416L417 93A8 8 0 0 1 425 85L437 85A8 8 0 0 1 445 93L445 437A8 8 0 0 1 437 445L107 445A55 55 0 0 1 52 390Z"/><path fill="#fff" d="M130 348L375 348A20 20 0 0 1 375 388L130 388A20 20 0 0 1 130 348Z"/></svg><div class="wm"><b>DOSTYQ</b><span>SCHOOL</span></div></div>
+  <div class="month"><b>ЖЕЛТОҚСАН 2026</b><span>ДЕКАБРЬ</span></div>
+  <div class="eyebrow">АЙ ҚҰНДЫЛЫҒЫ · ЦЕННОСТЬ МЕСЯЦА</div>
+  <div class="title"><div><span>ПАТРИОТИЗМ</span><span class="s g">және</span></div>
+    <div><span class="g">ТАБАНДЫЛЫҚ</span><span class="ay">АЙЫ</span></div></div>
+  <div class="sub">Месяц патриотизма и упорства</div>
+  <div class="orn"><svg width="720" height="30" viewBox="0 0 720 30" fill="none" stroke="#FFC94A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M30 30V22C30 10 18 4 11 9C5 13 7 22 14 21C18 20 18 15 15 14M30 22C30 10 42 4 49 9C55 13 53 22 46 21C42 20 42 15 45 14"/><path d="M90 30V22C90 10 78 4 71 9C65 13 67 22 74 21C78 20 78 15 75 14M90 22C90 10 102 4 109 9C115 13 113 22 106 21C102 20 102 15 105 14"/><path d="M150 30V22C150 10 138 4 131 9C125 13 127 22 134 21C138 20 138 15 135 14M150 22C150 10 162 4 169 9C175 13 173 22 166 21C162 20 162 15 165 14"/><path d="M210 30V22C210 10 198 4 191 9C185 13 187 22 194 21C198 20 198 15 195 14M210 22C210 10 222 4 229 9C235 13 233 22 226 21C222 20 222 15 225 14"/><path d="M270 30V22C270 10 258 4 251 9C245 13 247 22 254 21C258 20 258 15 255 14M270 22C270 10 282 4 289 9C295 13 293 22 286 21C282 20 282 15 285 14"/><path d="M330 30V22C330 10 318 4 311 9C305 13 307 22 314 21C318 20 318 15 315 14M330 22C330 10 342 4 349 9C355 13 353 22 346 21C342 20 342 15 345 14"/><path d="M390 30V22C390 10 378 4 371 9C365 13 367 22 374 21C378 20 378 15 375 14M390 22C390 10 402 4 409 9C415 13 413 22 406 21C402 20 402 15 405 14"/><path d="M450 30V22C450 10 438 4 431 9C425 13 427 22 434 21C438 20 438 15 435 14M450 22C450 10 462 4 469 9C475 13 473 22 466 21C462 20 462 15 465 14"/><path d="M510 30V22C510 10 498 4 491 9C485 13 487 22 494 21C498 20 498 15 495 14M510 22C510 10 522 4 529 9C535 13 533 22 526 21C522 20 522 15 525 14"/><path d="M570 30V22C570 10 558 4 551 9C545 13 547 22 554 21C558 20 558 15 555 14M570 22C570 10 582 4 589 9C595 13 593 22 586 21C582 20 582 15 585 14"/><path d="M630 30V22C630 10 618 4 611 9C605 13 607 22 614 21C618 20 618 15 615 14M630 22C630 10 642 4 649 9C655 13 653 22 646 21C642 20 642 15 645 14"/><path d="M690 30V22C690 10 678 4 671 9C665 13 667 22 674 21C678 20 678 15 675 14M690 22C690 10 702 4 709 9C715 13 713 22 706 21C702 20 702 15 705 14"/></svg></div>
+</section>
+<section class="card">
+  <div class="sec"><b>ЖЕЛТОҚСАН КҮНТІЗБЕСІ</b><span>Календарь на декабрь</span></div>
+  <div class="wds"><div class="wd"><b>Дс</b><span>Пн</span></div><div class="wd"><b>Сс</b><span>Вт</span></div><div class="wd"><b>Ср</b><span>Ср</span></div><div class="wd"><b>Бс</b><span>Чт</span></div><div class="wd"><b>Жм</b><span>Пт</span></div><div class="wd we"><b>Сб</b><span>Сб</span></div><div class="wd we"><b>Жс</b><span>Вс</span></div></div>
+  <div class="rows"><div class="row"><div class="c empty"></div><div class="c wk" style="border-top-color:#F08A1C"><span class="n">1</span></div><div class="c wk" style="border-top-color:#F08A1C"><span class="n">2</span></div><div class="c wk" style="border-top-color:#F08A1C"><span class="n">3</span></div><div class="c wk" style="border-top-color:#F08A1C"><span class="n">4</span></div><div class="c we"><span class="n">5</span></div><div class="c we"><span class="n">6</span></div></div><div class="row"><div class="c wk" style="border-top-color:#8E2DA8"><span class="n">7</span></div><div class="c wk" style="border-top-color:#8E2DA8"><span class="n">8</span></div><div class="c wk" style="border-top-color:#8E2DA8"><span class="n">9</span></div><div class="c wk" style="border-top-color:#8E2DA8"><span class="n">10</span></div><div class="c wk" style="border-top-color:#8E2DA8"><span class="n">11</span></div><div class="c we"><span class="n">12</span></div><div class="c we"><span class="n">13</span></div></div><div class="row"><div class="c wk" style="border-top-color:#0096B7"><span class="n">14</span></div><div class="c hit" style="background:#FFC94A"><span class="n" style="color:#0B3B4F">15</span><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B3B4F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span></div><div class="c hit" style="background:#0083A8"><span class="n" style="color:#fff">16</span><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg></span></div><div class="c wk" style="border-top-color:#0096B7"><span class="n">17</span></div><div class="c wk" style="border-top-color:#0096B7"><span class="n">18</span></div><div class="c we"><span class="n">19</span></div><div class="c we"><span class="n">20</span></div></div><div class="row"><div class="c wk" style="border-top-color:#11A38C"><span class="n">21</span></div><div class="c wk" style="border-top-color:#11A38C"><span class="n">22</span></div><div class="c wk" style="border-top-color:#11A38C"><span class="n">23</span></div><div class="c hit" style="background:#FFC94A"><span class="n" style="color:#0B3B4F">24</span><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B3B4F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/></svg></span></div><div class="c hol"><span class="n">25</span><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5b8aa0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><line x1="2" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="22"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/></svg></span></div><div class="c hol"><span class="n">26</span></div><div class="c hol"><span class="n">27</span></div></div><div class="row"><div class="c hol"><span class="n">28</span></div><div class="c hol"><span class="n">29</span></div><div class="c hol"><span class="n">30</span></div><div class="c hol"><span class="n">31</span></div><div class="c empty"></div><div class="c empty"></div><div class="c empty"></div></div></div>
+  <div class="legend"><span><i style="background:#FFC94A"></i><b>15 · 24</b> Іс-шара · Мероприятие</span>
+    <span><i style="background:#0083A8"></i><b>16</b> Тәуелсіздік күні</span>
+    <span><i style="background:#e3f1f6"></i><b>25–31</b> Демалыс · Каникулы</span></div>
+</section>
+<section class="topics"><div class="tp"><span class="chip" style="background:#F08A1C">1-АПТА · 1–4</span><b class="nw">Табандылық — табыстың кілті</b><span class="nw">Упорство — ключ к успеху</span></div><div class="tp"><span class="chip" style="background:#8E2DA8">2-АПТА · 7–11</span><b class="nw">Бір күн емес — күн сайын</b><span class="nw">Не один день — а каждый день</span></div><div class="tp"><span class="chip" style="background:#0096B7">3-АПТА · 14–18</span><b class="nw">Тәуелсіздік — ата-бабаның аманаты</b><span class="nw">Независимость — завет предков</span></div><div class="tp"><span class="chip" style="background:#11A38C">4-АПТА · 21–24</span><b class="nw">Туған жерім — тұғырым</b><span class="nw">Родная земля — моя опора</span></div></section>
+<section class="tl">
+  <div class="sec"><b>АЙ ІС-ШАРАЛАРЫ</b><span>Мероприятия месяца</span></div>
+  <div class="line"></div><div class="ev"><div class="d nw">1–4</div><div class="pin" style="background:#F08A1C"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div><div class="t"><b class="nw">«Табандылық тарихы» стенді</b><span class="nw">Стенд «История упорства»</span></div></div><div class="ev"><div class="d nw">1–4</div><div class="pin" style="background:#F08A1C"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M22 20v-9H2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2Z"/><path d="M18 11V4H6v7"/><path d="M15 22v-4a3 3 0 0 0-3-3a3 3 0 0 0-3 3v4"/><path d="M22 11V9"/><path d="M2 11V9"/><path d="M6 4V2"/><path d="M18 4V2"/><path d="M10 4V2"/><path d="M14 4V2"/></svg></div><div class="t"><b class="nw">«Ең биік башня»</b><span class="nw">«Самая высокая башня»</span></div></div><div class="ev"><div class="d nw">14–18</div><div class="pin" style="background:#0096B7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></div><div class="t"><b class="nw">«Сұрақ бауырсақ»</b><span class="nw">«Вопрос-баурсак»</span></div></div><div class="ev"><div class="d nw">14–18</div><div class="pin" style="background:#0096B7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><div class="t"><b class="nw">«Өсу көшбасшылары»</b><span class="nw">Награждение «Лидеры роста»</span></div></div><div class="ev"><div class="d nw">15</div><div class="pin" style="background:#0096B7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><div class="t"><b class="nw">«Тәуелсіздік — тұғырым»</b><span class="nw">Праздничный концерт</span></div></div><div class="ev"><div class="d nw">16</div><div class="pin" style="background:#0096B7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg></div><div class="t"><b class="nw">Тәуелсіздік күні</b><span class="nw">День Независимости</span></div></div><div class="ev"><div class="d nw">24</div><div class="pin" style="background:#11A38C"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/></svg></div><div class="t"><b class="nw">Жаңа жылдық концерт · лотерея</b><span class="nw">Новогодний концерт и лотерея</span></div></div><div class="ev"><div class="d nw">25</div><div class="pin" style="background:#7fb3c8"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><line x1="2" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="22"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/></svg></div><div class="t"><b class="nw">Қысқы демалыс басталады</b><span class="nw">Начало зимних каникул</span></div></div>
+</section>
+<footer class="foot"><b>«Тамшы тамып тас тесер» · Халық мақалы</b><span>Капля камень точит · Народная пословица</span></footer>
+
+</div></body></html>
