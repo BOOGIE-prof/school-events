@@ -58,7 +58,9 @@ WEEKS = [
                 (None, "castle", "«Ең биік башня»", "«Самая высокая башня»")]),
     dict(n=2, days=range(7, 12), dates="7–11", color="#8E2DA8", tint="#f1e1f6",
          kz="Бір күн емес —<br>күн сайын", ru="Не один день —<br>а каждый день",
-         items=[(None, "scroll", "Тарих апталығы", "Неделя истории")]),
+         # мероприятий в эту неделю нет — показываем цель недели из плана
+         goal=("Күнделікті жүйелі еңбекке және<br>жақсы әдетке баулу", "Привычка трудиться каждый день"),
+         items=[]),
     dict(n=3, days=range(14, 19), dates="14–18", color="#0096B7", tint="#d8f0f6",
          kz="Тәуелсіздік —<br>ата-бабаның аманаты", ru="Независимость —<br>завет предков",
          items=[([15], "music", "«Тәуелсіздік — тұғырым»", "Праздничный концерт"),
@@ -132,7 +134,10 @@ def cards_html():
             f'<span>{w["dates"]} желтоқсан · декабря</span></div>'
             f'<div class="topic" style="color:{w["color"]}">{w["kz"]}</div>'
             f'<div class="topic-ru">{w["ru"]}</div>'
-            f'<div class="its">{"".join(items)}</div></div>')
+            + (f'<div class="goal" style="border-color:{w["color"]}55"><em style="color:{w["color"]}">'
+               f'АПТА МАҚСАТЫ · ЦЕЛЬ НЕДЕЛИ</em><b>{w["goal"][0]}</b><span>{w["goal"][1]}</span></div>'
+               if w.get("goal") else '')
+            + f'<div class="its">{"".join(items)}</div></div>')
     return "".join(out)
 
 
@@ -203,6 +208,10 @@ body {{ font-family: 'Montserrat', sans-serif; color: #241a26; }}
 .topic {{ padding: 10px 16px 0; font-size: 18px; font-weight: 800; line-height: 22px; }}
 .topic-ru {{ padding: 4px 16px 0; font-size: 13.5px; font-weight: 500; font-style: italic; line-height: 17px; color: #7a6a7d; }}
 .its {{ padding: 10px 14px 0; display: flex; flex-direction: column; gap: 6px; }}
+.goal {{ margin: 10px 18px 0; padding: 2px 0 2px 10px; border-left: 4px solid; }}
+.goal em {{ display: block; font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }}
+.goal b {{ display: block; font-size: 15px; font-weight: 700; line-height: 19px; margin-top: 6px; color: #241a26; }}
+.goal span {{ display: block; font-size: 12.5px; font-weight: 500; font-style: italic; color: #6c5d6e; margin-top: 6px; }}
 .it {{ display: flex; align-items: center; gap: 12px; }}
 .mk {{ width: 40px; height: 40px; border-radius: 11px; flex: none; display: flex; align-items: center; justify-content: center; }}
 .mk.date {{ width: 60px; flex-direction: column; color: #fff; text-align: center; }}
